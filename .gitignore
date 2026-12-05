@@ -8,4 +8,9 @@ data/replays/
 data/feedback/
 *.log
 .DS_Store
+
+# Offline arena editor: local-only, kept out of git (see README)
+tools/arena-editor/
 data/.editor-backups/
+data/*.csv.tmp
+hayashi-arena-editor*.zip

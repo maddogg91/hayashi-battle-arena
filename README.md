@@ -13,12 +13,18 @@ npm run build   # builds the client into public/app
 npm start        # serves the app + Socket.IO on $PORT (default 8080)
 ```
 
-### Offline data editor
+### Offline data editor (local only)
 
-`npm run editor` starts a local-only editor at http://127.0.0.1:5178. Use it
-to browse characters, tune move damage and stats, and write cutscene
-dialogue. It edits `data/*.csv` directly and is never deployed. See
-[tools/arena-editor/README.md](tools/arena-editor/README.md).
+The roster/moveset/dialogue editor is not stored in this repository. It's
+handed out as `hayashi-arena-editor.zip` and git ignores it once unpacked:
+
+1. Unzip it into `tools/`, so you get `tools/arena-editor/server.js`.
+2. Run `npm run editor` from the repo root, or the `start-editor.sh` /
+   `start-editor.cmd` launcher inside the folder.
+3. Open http://127.0.0.1:5178.
+
+It edits `data/*.csv` directly and is never deployed. See
+`tools/arena-editor/README.md` in the package for details.
 
 ### Optional: Discord notifications
 
