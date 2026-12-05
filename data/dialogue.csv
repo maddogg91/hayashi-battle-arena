@@ -1,9 +1,8 @@
 pair,order,speaker,line
-Shou|Jett Kimura,1,Shou,"Your bullets won't touch the demon within."
-Shou|Jett Kimura,2,Jett Kimura,"Good thing I brought magic, not metal."
+Arisa Huang|Jett Kimura,1,Arisa Huang,I thought you would find a way to avoid training today.
+Arisa Huang|Jett Kimura,2,Jett Kimura,And miss a chance with a one-on-one with my favorite Guild leader? Nah!
 Shou|*,1,Shou,"I do not fear what comes next."
 *|Jett Kimura,1,Jett Kimura,"Make it quick."
-Arisa Huang|*,1,Arisa Huang,"Stay close. I don't lose my family."
 Maako Karsean|*,1,Maako Karsean,"H-hey! I'll protect everyone, I swear it!"
 Erika Sharp|*,1,Erika Sharp,"Forgive me. This is going to hurt."
 Star Trethowan|*,1,Star Trethowan,"Aw, you're kind of cute. Still going down, though."
@@ -29,3 +28,67 @@ Kara Higgins|*,1,Kara Higgins,"Listen closely. The battle has its own rhythm."
 *|*,1,Narrator,"The Hayashi Academy arena crackles with anticipation as both squads take their positions."
 *|*,2,Narrator,"Five fighters a side. Only one team walks away victorious."
 *|*,3,Narrator,"Let the battle begin!"
+Arisa Huang|Shou,1,Arisa Huang,S-shou... I won't take it easy because you're my subordinate.
+Arisa Huang|Shou,2,Shou,...Arisa... Forgive me.
+Arisa Huang|Maako Karsean,1,Arisa Huang,You never fail to impress me Maako. Show me what you've got.
+Arisa Huang|Maako Karsean,2,Maako Karsean,I...I-impress you? Now I'm extra motivated!
+Arisa Huang|Erika Sharp,1,Arisa Huang,We have to train to be tough Erika! We can't let the boys outdo us.
+Arisa Huang|Erika Sharp,2,Erika Sharp,It's fine! I'd rather play a support role anyway.
+Arisa Huang|Star Trethowan,1,Arisa Huang,I won't drop my guard against an opponent like you Star...
+Arisa Huang|Star Trethowan,2,Star Trethowan,It seems there's a bite to your bark Arisa.
+Arisa Huang|Kairu Yusoko,1,Arisa Huang,"How am I supposed to keep up with your energy, Kairu?"
+Arisa Huang|Kairu Yusoko,2,Kairu Yusoko,Your summons pack a punch Arisa!
+Arisa Huang|Sai Ryuzaki,1,Arisa Huang,"I'll avoid your chains at all costs, Sai."
+Arisa Huang|Sai Ryuzaki,2,Sai Ryuzaki,You're tougher than you look purple girl.
+Arisa Huang|Tana Phoenix,1,Arisa Huang,I need to be careful... Tana doesn't like holding back.
+Arisa Huang|Tana Phoenix,2,Tana Phoenix,What are you murmuring about Arisa? If you're scared go ahead and quit now.
+Arisa Huang|Paul Watoski,1,Arisa Huang,You realize Alasia is using you right?
+Arisa Huang|Paul Watoski,2,Paul Watoski,She told me that you'd say that to get in my head.
+Arisa Huang|Alasia Maltese,1,Arisa Huang,You stay away from my team!
+Arisa Huang|Alasia Maltese,2,Alasia Maltese,Jett specifically I would assume.
+Arisa Huang|Lyra,1,Arisa Huang,It's tough to go all out against you Lyra... you're like a little sister I never had.
+Arisa Huang|Lyra,2,Lyra,I... I don't want to be underestimated.
+Arisa Huang|Kobayashi,1,Arisa Huang,I respect how you run your guild Kobayashi. You are wise beyond your years.
+Arisa Huang|Kobayashi,2,Kobayashi,As are you Arisa. You've shown me that there's more than one way to be a leader.
+Arisa Huang|Sora Lorashu,1,Arisa Huang,Please stop letting Jett corrupt you Sora.
+Arisa Huang|Sora Lorashu,2,Sora Lorashu,Huh? What do you mean? Jett's a super cool ladies man! I'm just borrowing some of his aura.
+Arisa Huang|Rock West,1,Arisa Huang,Fighting an instructor doesn't seem too fair.
+Arisa Huang|Rock West,2,Rock West,"Don't worry if it gets too intense, you can always say uncle."
+Arisa Huang|Teru Fukuzawa,1,Arisa Huang,You were also in the AERO guild when you were a student.
+Arisa Huang|Teru Fukuzawa,2,Teru Fukuzawa,Unfortunately you're getting the lineage of the cursed guild. Tough luck.
+Arisa Huang|Leia Claasen,1,Arisa Huang,I respect you immensely instructor. Please show me how I can protect the ones I love.
+Arisa Huang|Leia Claasen,2,Leia Claasen,Start by running a few miles in the morning. Your cardio is lacking for the amount of magical prowess you possess.
+Jett Kimura|Arisa Huang,1,Jett Kimura,You came all this way for me Arisa? I'm truly blessed.
+Jett Kimura|Arisa Huang,2,Arisa Huang,Your words won't save you from this fight Jett... I suggest you prepare yourself.
+Jett Kimura|Shou,1,Jett Kimura,Damn... not like I have a choice.
+Jett Kimura|Shou,2,Shou,You'll be wise not to be so passive in this fight Jett.
+Jett Kimura|Maako Karsean,1,Jett Kimura,Just give up already Maako. You're delaying my nap.
+Jett Kimura|Maako Karsean,2,Maako Karsean,Hell no! If I beat you in front of the girls then maybe they'll find me cuter than you.
+Jett Kimura|Erika Sharp,1,Jett Kimura,Is this a date or are you really trying to spar with me?
+Jett Kimura|Erika Sharp,2,Erika Sharp,Oh~ Um... Let's take this seriously okay.
+Jett Kimura|Star Trethowan,1,Jett Kimura,There's no way I'm going to survive in a battle against your techniques.
+Jett Kimura|Star Trethowan,2,Star Trethowan,Sadly the hot guys never last too long around me.
+Jett Kimura|Kairu Yusoko,1,Jett Kimura,Sup boy scout. Mind if I use you for target practice?
+Jett Kimura|Kairu Yusoko,2,Kairu Yusoko,Jett! Haha! Just try to hit me.
+Jett Kimura|Sai Ryuzaki,1,Jett Kimura,The battle of the lazy students. Who will win?
+Jett Kimura|Sai Ryuzaki,2,Sai Ryuzaki,You're lazy. I'm just not interested in participating in the academy's activities.
+Jett Kimura|Liara Mitsuke,1,Jett Kimura,I've seen you glancing in the same direction as me on occasion. Didn't realize you were so chill Liara.
+Jett Kimura|Liara Mitsuke,2,Liara Mitsuke,Erhem... my eyes are for analyzing the world around me... you never know when I threat may arise.
+Jett Kimura|Tana Phoenix,1,Jett Kimura,Heard you have a thing for a certain hothead.
+Jett Kimura|Tana Phoenix,2,Tana Phoenix,What! Is your idiot friend spreading stupid rumors about us?
+Jett Kimura|Ben Sherman,1,Jett Kimura,Ben bro... you're training way too much. Haven't you already maxed out your physical stats.
+Jett Kimura|Ben Sherman,2,Ben Sherman,Never stop going until you break your limits. I'd say your charisma stat is at an all time high Jett.
+Jett Kimura|Alasia Maltese,1,Jett Kimura,You're a dangerous one Alasia. I can't afford to be too lax around you.
+Jett Kimura|Alasia Maltese,2,Alasia Maltese,I'll take that as a compliment. To have even the usual cool-headed Jett on edge has to be an accomplishment.
+Jett Kimura|Lyra,1,Jett Kimura,Lyra... I don't want to see the boy scout upset after this. Just quit.
+Jett Kimura|Lyra,2,Lyra,Kairu wouldn't want me to quit no matter what.
+Jett Kimura|Arthur Kinglion,1,Jett Kimura,For a sniper... you're not really great at staying concealed.
+Jett Kimura|Arthur Kinglion,2,Arthur Kinglion,Heh! Don't try to distract me. I'll show you that I'm the best sharpshooter at the academy.
+Jett Kimura|Sora Lorashu,1,Jett Kimura,You gotta show me how to use those swords one day.
+Jett Kimura|Sora Lorashu,2,Sora Lorashu,No fair! Those guns are only wired to your magical signature. My swords don't work the same way.
+Jett Kimura|Teru Fukuzawa,1,Jett Kimura,How is it that you're able to use my techniques?
+Jett Kimura|Teru Fukuzawa,2,Teru Fukuzawa,Gun magic extends beyond just the Kimura line. My great-grandmother's maiden name is Kimura.
+Jett Kimura|Leia Claasen,1,Jett Kimura,Why are all the hot teachers ridiculously strong?
+Jett Kimura|Leia Claasen,2,Leia Claasen,The question you should be asking yourself is why are you so weak!
+Jett Kimura|Rock West,1,Jett Kimura,"If Maako was a teacher he'd rival you for the most ridiculous one. "
+Jett Kimura|Rock West,2,Rock West,That's no way to speak to a superior! You better hope your skills backup that mouth of yours.
